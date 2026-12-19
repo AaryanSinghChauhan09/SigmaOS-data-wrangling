@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-wrangling-maintenance
-description: Maintain SigmaOS-data-wrangling (sigmaos): Maintain SigmaOS-data-wrangling implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-data-wrangling (sigmaos): Maintain SigmaOS-data-wrangling implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-data-wrangling Maintenance & Parity Skill
