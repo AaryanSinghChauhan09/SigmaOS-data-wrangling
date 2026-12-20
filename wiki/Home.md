@@ -1,6 +1,6 @@
 # SigmaOS-data-wrangling
 
-SigmaOS -data-wrangling component.
+CLI for sigmaos-data-wrangling.
 
 ## Overview
 
