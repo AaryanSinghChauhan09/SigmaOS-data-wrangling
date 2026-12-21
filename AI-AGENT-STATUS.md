@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-data-wrangling
 - **Description:** CLI for sigmaos-data-wrangling
-- **Implementation:** Rust crate — 2 source file(s), ~524 LOC
+- **Implementation:** Rust — 2 source file(s), ~524 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
