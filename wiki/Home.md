@@ -4,7 +4,7 @@ CLI for sigmaos-data-wrangling.
 
 ## Overview
 
-`SigmaOS-data-wrangling` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-wrangling` — CLI for sigmaos-data-wrangling. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
