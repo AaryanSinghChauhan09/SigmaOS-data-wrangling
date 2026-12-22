@@ -3,7 +3,7 @@ name = "sigmaos-data-wrangling"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS data wrangling / ETL pipeline engine (JSON/CSV transforms)"
+description = "CLI for sigmaos-data-wrangling"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
