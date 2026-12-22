@@ -1,6 +1,6 @@
 [component]
 name = "data-wrangling"
-description = "CLI for sigmaos-data-wrangling"
+description = "ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records"
 id = "sigmaos-data-wrangling"
 kind = "component"
 license = "GPL-3.0-or-later"

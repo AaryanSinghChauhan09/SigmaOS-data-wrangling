@@ -1,10 +1,10 @@
 # SigmaOS-data-wrangling Component Wiki
 
-CLI for sigmaos-data-wrangling
+ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records
 
 ## Overview
 
-SigmaOS-data-wrangling is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-data-wrangling`
 

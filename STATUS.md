@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-data-wrangling
+- **Description:** ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `data-wrangling` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

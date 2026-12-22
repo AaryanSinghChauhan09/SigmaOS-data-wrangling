@@ -1,10 +1,10 @@
 # SigmaOS-data-wrangling
 
-CLI for sigmaos-data-wrangling.
+ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records.
 
 ## Overview
 
-`SigmaOS-data-wrangling` — CLI for sigmaos-data-wrangling. It follows the fleet-wide
+`SigmaOS-data-wrangling` — ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
