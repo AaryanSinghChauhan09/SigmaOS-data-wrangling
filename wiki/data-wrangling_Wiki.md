@@ -6,7 +6,7 @@ CLI for sigmaos-data-wrangling
 
 SigmaOS-data-wrangling is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-data-wrangling`
 
 **Depends on:** (none)
 
