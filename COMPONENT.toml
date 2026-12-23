@@ -15,4 +15,4 @@ provides = ["sigmaos-data-wrangling"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
