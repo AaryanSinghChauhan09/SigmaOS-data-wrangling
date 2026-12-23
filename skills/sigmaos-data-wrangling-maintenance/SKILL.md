@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-data-wrangling` code, tests, manifest
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-data-wrangling" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
