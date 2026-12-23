@@ -1,5 +1,5 @@
 [component]
-name = "data-wrangling"
+name = "SigmaOS-data-wrangling"
 description = "ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records"
 id = "sigmaos-data-wrangling"
 kind = "component"
